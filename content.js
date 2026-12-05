@@ -7,7 +7,7 @@ const portfolio = {
   summary: "用代码把开放数据变成可理解的信息。我专注网页采集、数据清洗与自动化流程。",
   status: "持续充电中",
   location: "中国 · 湖北·荆门",
-  email: "356085@qq.com",
+  email: "3560852860@qq.com",
   github: "https://github.com/slander-auto/slander-auto.github.io",
   csdn: "https://blog.csdn.net/slander_auto?spm=1000.2115.3001.10640",
   gitee: "https://gitee.com/defamation",
