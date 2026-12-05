@@ -10,7 +10,7 @@ const portfolio = {
   email: "356085@qq.com",
   github: "slander-auto.github.io",
   csdn: "https://blog.csdn.net/slander_auto?spm=1000.2115.3001.10640",
-  gitee: "https://blog.csdn.net/slander_auto?spm=1000.2115.3001.5343",
+  gitee: "https://gitee.com/defamation",
   resumeUrl: "",
   studyHours: "180+",
   skillCount: "06",
