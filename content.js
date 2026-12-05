@@ -8,7 +8,7 @@ const portfolio = {
   status: "持续充电中",
   location: "中国 · 湖北·荆门",
   email: "356085@qq.com",
-  github: "slander-auto.github.io",
+  github: "https://github.com/slander-auto/slander-auto.github.io",
   csdn: "https://blog.csdn.net/slander_auto?spm=1000.2115.3001.10640",
   gitee: "https://gitee.com/defamation",
   resumeUrl: "",
